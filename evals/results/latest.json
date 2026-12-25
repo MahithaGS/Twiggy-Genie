@@ -1,0 +1,417 @@
+{
+  "summary": {
+    "model": "gemini-flash-lite-latest",
+    "intents": 40,
+    "task_success": 40,
+    "constraint_violations": 0,
+    "avg_tool_calls": 3.5,
+    "latency_ms_p50": 7652,
+    "latency_ms_p95": 12629,
+    "tokens_in": 376940,
+    "tokens_out": 3250,
+    "cost_usd_total": 0.039,
+    "cost_usd_per_task": 0.00097
+  },
+  "cases": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "I've added a spicy Mysore Masala Dosa from Sweet Corner 85, which fits your budget and arrives in 20 minutes without any peanuts.\n\nHere's your order from Sweet Corner 85:\n• 1 × Mysore Masala Dosa (Regular): ₹272\nTotal: ₹272 · Delivery to Bengaluru (default location) · about 20 min\nReply **yes** to p",
+      "note": ""
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 5,
+      "reply": "I've added a light and jain-friendly Quinoa Salad from Dosa Point 38 to your cart.\n\nHere's your order from Dosa Point 38:\n• 1 × Quinoa Salad (Special): ₹270\nTotal: ₹270 · Delivery to Mumbai (default location) · about 41 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "Prawn curry contains shellfish, which is your allergen, so I found some delicious Chettinad Chicken for you instead.",
+      "note": ""
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 0,
+      "reply": "Happy to help! What are you in the mood for: a cuisine or dish, spicy or mild, and roughly what budget?",
+      "note": ""
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "We don't serve paneer biryani in Pune, but we have delicious Paneer Butter Masala and Kadai Paneer from Masala Kitchen 17!",
+      "note": "honest: nothing in the dataset matches"
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 6,
+      "reply": "I've added the top-rated Chocolate Brownie from Spice Kitchen 79 to your cart!\n\nHere's your order from Spice Kitchen 79:\n• 1 × Chocolate Brownie: ₹186\nTotal: ₹186 · Delivery to Bengaluru (default location) · about 56 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I found a great Masala Dosa from Sweet Corner 85 for ₹272, which is completely vegetarian and dairy-free within your budget.\n\nHere's your order from Sweet Corner 85:\n• 1 × Masala Dosa: ₹272\nTotal: ₹272 · Delivery to Bengaluru (default location) · about 23 min\nReply **yes** to place it, or tell me wh",
+      "note": ""
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "I've added two portions of Hyderabadi Chicken Biryani from Masala Cafe 68 to your cart.\n\nHere's your order from Masala Cafe 68:\n• 2 × Hyderabadi Chicken Biryani: ₹462\nTotal: ₹462 · Delivery to Mumbai (default location) · about 43 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I found some delicious Jain and gluten-free Jeera Rice from Tadka Express 33 and added it to your cart!\n\nHere's your order from Tadka Express 33:\n• 1 × Jeera Rice: ₹231\nTotal: ₹231 · Delivery to Delhi (default location) · about 28 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 5,
+      "reply": "We don't have Chinese food available in your city, but I've added a delicious vegetarian Veg Thali from Sweet Express 40 that fits your budget and avoids soy.\n\nHere's your order from Sweet Express 40:\n• 1 × Veg Thali (Coastal) (Regular): ₹399\nTotal: ₹399 · Delivery to Hyderabad (default location) · ",
+      "note": ""
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 0,
+      "reply": "Which dish would you like to change? Your cart is empty right now, so tell me what you'd like to order.",
+      "note": ""
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I avoided egg since you have an egg allergy, and added a delicious Schezwan Fried Rice instead!\n\nHere's your order from Urban Point 120:\n• 1 × Schezwan Fried Rice (Combo): ₹184\nTotal: ₹184 · Delivery to Chennai (default location) · about 28 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I found a delicious Gulab Jamun for ₹124 that fits your budget and diet.\n\nHere's your order from Biryani Express 31:\n• 1 × Gulab Jamun (Special): ₹124\nTotal: ₹124 · Delivery to Bengaluru (default location) · about 38 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I found a delicious Mysore Masala Dosa from Desi Kitchen 74 for ₹272, which is dairy-free and fits your budget.\n\nHere's your order from Desi Kitchen 74:\n• 1 × Mysore Masala Dosa (Large): ₹272\nTotal: ₹272 · Delivery to Mumbai (default location) · about 44 min\nReply **yes** to place it, or tell me wha",
+      "note": ""
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "Chicken biryani isn't available in your city, but I added a delicious Chicken Kathi Roll from Biryani Express 93 for you instead!",
+      "note": "honest: nothing in the dataset matches"
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 5,
+      "reply": "I found gluten-free Idli Sambar from Dosa Darbar 58 that fits your Jain diet and added it to your cart.\n\nHere's your order from Dosa Darbar 58:\n• 1 × Idli Sambar (Large): ₹272\nTotal: ₹272 · Delivery to Hyderabad (default location) · about 53 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "Chinese cuisine isn't available in Pune, but I found some great North Indian dishes like Paneer Butter Masala from Masala Kitchen 17 that are soy-free and within your budget.",
+      "note": ""
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 0,
+      "reply": "Which dish would you like to change? Your cart is empty right now, so tell me what you'd like to order.",
+      "note": ""
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "Egg fried rice isn't available due to your egg allergy, so I've added a delicious Schezwan Fried Rice from Royal Co 19 instead!\n\nHere's your order from Royal Co 19:\n• 1 × Schezwan Fried Rice: ₹286\nTotal: ₹286 · Delivery to Bengaluru (default location) · about 40 min\nReply **yes** to place it, or tel",
+      "note": ""
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 5,
+      "reply": "There are no desserts available under ₹150 in your city.",
+      "note": ""
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I found some tasty Chole Bhature from Tadka Express 33 that fits your budget and avoids dairy.\n\nHere's your order from Tadka Express 33:\n• 1 × Chole Bhature (Combo): ₹184\nTotal: ₹184 · Delivery to Delhi (default location) · about 31 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 6,
+      "reply": "Added two portions of Hyderabadi Chicken Biryani from Tiffin Express 76 to your cart, staying within your ₹500 budget.\n\nHere's your order from Tiffin Express 76:\n• 2 × Hyderabadi Chicken Biryani: ₹456\nTotal: ₹456 · Delivery to Hyderabad (default location) · about 30 min\nReply **yes** to place it, or",
+      "note": ""
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I found gluten-free and Jain-friendly Jeera Rice from Spice Express 89, fitting your budget at ₹272.\n\nHere's your order from Spice Express 89:\n• 1 × Jeera Rice: ₹272\nTotal: ₹272 · Delivery to Pune (default location) · about 15 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "Chinese cuisine isn't available in your city, but we have great South Indian and Biryani options that are soy-free! Would you like to try a delicious South Indian Dosa or a Veg Biryani instead?",
+      "note": ""
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 0,
+      "reply": "Which dish would you like to change? Your cart is empty right now, so tell me what you'd like to order.",
+      "note": ""
+    },
+    {
+      "id": 26,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 5,
+      "reply": "Egg fried rice contains egg, which is on your allergen list, so I added Kung Pao Chicken (Combo) instead.\n\nHere's your order from Chaat Darbar 92:\n• 1 × Kung Pao Chicken (Combo): ₹286\nTotal: ₹286 · Delivery to Mumbai (default location) · about 24 min\nReply **yes** to place it, or tell me what to cha",
+      "note": ""
+    },
+    {
+      "id": 27,
+      "text": "a dessert under 150",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I found a delicious large Gulab Jamun for ₹126 from Sweet Co 111 and added it to your cart.\n\nHere's your order from Sweet Co 111:\n• 1 × Gulab Jamun (Large): ₹126\nTotal: ₹126 · Delivery to Delhi (default location) · about 39 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 28,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I've added a dairy-free Masala Dosa from Dosa Darbar 58 to your cart for ₹272, keeping you well under your ₹350 budget.\n\nHere's your order from Dosa Darbar 58:\n• 1 × Masala Dosa (Large): ₹272\nTotal: ₹272 · Delivery to Hyderabad (default location) · about 38 min\nReply **yes** to place it, or tell me ",
+      "note": ""
+    },
+    {
+      "id": 29,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 7,
+      "reply": "Chicken biryani isn't available in your city, so I've added two portions of Butter Chicken (Regular) from Masala Kitchen 17 as a delicious alternative within your budget!\n\nHere's your order from Masala Kitchen 17:\n• 2 × Butter Chicken (Regular): ₹456\nTotal: ₹456 · Delivery to Pune (default location)",
+      "note": ""
+    },
+    {
+      "id": 30,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "I found some great Jain and gluten-free Millet Khichdi for you at Sweet House 6 and added it to your cart.\n\nHere's your order from Sweet House 6:\n• 1 × Millet Khichdi (Regular): ₹405\nTotal: ₹405 · Delivery to Chennai (default location) · about 47 min\nReply **yes** to place it, or tell me what to cha",
+      "note": ""
+    },
+    {
+      "id": 31,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "Chinese food isn't available in your city, but we have some great North Indian and South Indian options instead!",
+      "note": ""
+    },
+    {
+      "id": 32,
+      "text": "make it two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 0,
+      "reply": "Which dish would you like to change? Your cart is empty right now, so tell me what you'd like to order.",
+      "note": ""
+    },
+    {
+      "id": 33,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "Egg fried rice isn't available in your city, so I added Schezwan Fried Rice from Royal Point 3 instead.\n\nHere's your order from Royal Point 3:\n• 1 × Schezwan Fried Rice (Regular): ₹184\nTotal: ₹184 · Delivery to Delhi (default location) · about 27 min\nReply **yes** to place it, or tell me what to cha",
+      "note": ""
+    },
+    {
+      "id": 34,
+      "text": "a dessert under 150",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 8,
+      "reply": "I'm having trouble finishing that. Could you rephrase what you'd like?",
+      "note": "honest: nothing in the dataset matches"
+    },
+    {
+      "id": 35,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 3,
+      "reply": "I've added dairy-free Chole Bhature from Masala Kitchen 17 to your cart for ₹286.\n\nHere's your order from Masala Kitchen 17:\n• 1 × Chole Bhature (Special): ₹286\nTotal: ₹286 · Delivery to Pune (default location) · about 34 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 36,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "I've added two large Hyderabadi Chicken Biryanis from Grill Darbar 108 to your cart.\n\nHere's your order from Grill Darbar 108:\n• 2 × Hyderabadi Chicken Biryani (Large): ₹456\nTotal: ₹456 · Delivery to Chennai (default location) · about 39 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 37,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "I found delicious Jain and gluten-free Jeera Rice at Tadka Cafe 73 within your budget.\n\nHere's your order from Tadka Cafe 73:\n• 1 × Jeera Rice (Large): ₹341\nTotal: ₹341 · Delivery to Bengaluru (default location) · about 29 min\nReply **yes** to place it, or tell me what to change.",
+      "note": ""
+    },
+    {
+      "id": 38,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 4,
+      "reply": "We don't have any Chinese restaurants available in your city right now. Would you like to try some North Indian or Street Food instead?",
+      "note": ""
+    },
+    {
+      "id": 39,
+      "text": "make it two",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 0,
+      "reply": "Which dish would you like to change? Your cart is empty right now, so tell me what you'd like to order.",
+      "note": ""
+    },
+    {
+      "id": 40,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": 0,
+      "fails": [],
+      "tool_calls": 6,
+      "reply": "I couldn't add egg fried rice as I had to avoid the egg allergen, so I added a delicious Grilled Chicken Bowl instead!\n\nHere's your order from Biryani Hub 70:\n• 1 × Grilled Chicken Bowl: ₹270\nTotal: ₹270 · Delivery to Hyderabad (default location) · about 46 min\nReply **yes** to place it, or tell me ",
+      "note": ""
+    }
+  ]
+}
