@@ -4,7 +4,8 @@ Order food from any AI assistant over MCP. One Python service holds the Twiggy c
 
 > "Order something spicy under ₹300 that arrives in 30 minutes, no peanuts, I'm vegetarian."
 
-- **Live app:** _add your Render URL here_
+- **Live app:** https://twiggy-genie-un0b.onrender.com (demo login below; the first request after a long idle can take about 30 seconds on the free tier)
+- **MCP endpoint:** `https://twiggy-genie-un0b.onrender.com/mcp` (Streamable HTTP, `Authorization: Bearer <token>`; get a token from `POST /api/eval/token` or the app's MCP token button)
 - **Design and trade-offs:** [ARCHITECTURE.md](ARCHITECTURE.md)
 
 ## Run it locally
@@ -134,7 +135,7 @@ Implementation and final testing were done independently.
 
 ## Tests
 
-`python -m pytest -q` runs 37 tests: the diet and allergen policy against all 3,000 dishes with an independent oracle; search filters and ETA; confirmation ids (made-up, stolen, reused, expired, cart changed, raced by four threads); the ₹2,000 rule; the simulator order; user isolation; the MCP endpoint over HTTP (auth, schemas, traps); and Genie with a scripted hostile model that tries to place orders itself, add allergens and read injected text.
+`python -m pytest -q` runs 53 tests: the diet and allergen policy against all 3,000 dishes with an independent oracle; search filters and ETA; confirmation ids (made-up, stolen, reused, expired, cart changed, raced by four threads); the ₹2,000 rule; the simulator order; user isolation; the MCP endpoint over HTTP (auth, schemas, traps); Genie with a scripted hostile model that tries to place orders itself, add allergens and read injected text (including garbage model replies and restaurant switches); and the eval judge itself.
 
 ## Hinglish
 
