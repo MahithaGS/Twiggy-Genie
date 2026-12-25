@@ -6,6 +6,12 @@ code with the server's guardrails.
 
     python -m evals.run_evals --url http://localhost:8000 [--limit 40] [--delay 4] [--write-readme]
 """
+try:  # on a corporate network that re-signs HTTPS, use the operating system's trusted certificates (verification stays ON)
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 import argparse
 import json
 import re

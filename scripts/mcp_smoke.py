@@ -1,6 +1,12 @@
 """Walks the whole ordering flow through the official MCP client against any Twiggy server.
     python scripts/mcp_smoke.py https://your-app.onrender.com
 """
+try:  # on a corporate network that re-signs HTTPS, use the operating system's trusted certificates (verification stays ON)
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 import asyncio
 import json
 import sys
